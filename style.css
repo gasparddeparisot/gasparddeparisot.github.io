@@ -104,13 +104,13 @@ header .button {
 }
 header .button a {
   padding: 20px 80px;
-  color: #faf7f4;
+  color: #faf7f4 !important;
   border: 1px solid #b3aca7;
   width: 300px;
 }
 header .button:hover a {
   background: #bfbdbc85;
-  color: #e2dedb;
+  color: #e2dedb !important;
   transition: all 0.3s ease-in-out;
   text-decoration: none;
 }
